@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const contactLinks = [
     {
       name: "WHATSAPP",
-      url: "https://wa.me/33759177158",
+      url: "https://wa.me/33746762060",
       id: "whatsapp",
       className: "whatsapp",
       text: "WHATSAPP 🟢",
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
     },
     {
       name: "SIGNAL",
-      copyText: "@buddy68.68",
+      copyText: "@buddy_68.43",
       id: "signal",
       className: "signal",
       text: "SIGNAL 🔵",
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
     },
     {
       name: "TELEGRAM",
-      url: "https://t.me/buddy682",
+      url: "https://t.me/buddyfrmz",
       id: "telegram",
       className: "telegram-canal",
       text: "TELEGRAM ✈️",
@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100g", price: 250.0 },
               ],
             },
-            {
+          /*   {
               id: "la mousse",
               flag: "🇲🇦",
               name: "la mousse 🟡",
@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "10g", price: 50.0 },
                 { weight: "25g", price: 90.0 },
               ],
-            },
+            }, */
           ],
         },
         {
@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100g", price: 450.0 },
               ],
             },
-            {
+           /*  {
               id: "Dry premium",
               flag: "🇲🇦",
               name: "Dry premium 🏜️",
@@ -120,7 +120,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "10g", price: 50.0 },
                 { weight: "25g", price: 90.0 },
               ],
-            },
+            }, */
           ],
         },
         {
@@ -164,7 +164,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100g", price: 600.0 },
               ],
             },
-            {
+            /* {
               id: "Frozen",
               flag: "🇲🇦",
               name: "Frozen 🧊",
@@ -178,7 +178,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "10g", price: 50.0 },
                 { weight: "25g", price: 90.0 },
               ],
-            },
+            }, */
           ],
         },
         {
@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "🇨🇦 CALI CANADA",
           badgeText: "BuddyCoffee",
           products: [
-            {
+            /* {
               id: "Cali 🇨🇦",
               flag: "🇨🇦",
               name: "Cali 🇨🇦",
@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "10g", price: 50.0 },
                 { weight: "25g", price: 90.0 },
               ],
-            },
+            }, */
           ],
         },
         {
@@ -462,6 +462,29 @@ document.addEventListener("DOMContentLoaded", function () {
               type: "Jaune",
               image: "Product3C.png",
               video: "Video3C.mov",
+              description: "",
+              tarifs: [
+                { weight: "1g", price: 20.0 },
+                { weight: "5g", price: 80.0 },
+                { weight: "10g", price: 120.0 },
+              ],
+            },
+          ],
+        },
+          {
+          id: "KETA",
+          name: "🖋️ KETA",
+          badgeText: "BuddyCoffee",
+          products: [
+            {
+              id: "needels",
+              flag: "",
+              name: "needels 🧵",
+              farm: "BuddySelection 🧤",
+              promoEligible: true,
+              type: "Jaune",
+              image: "ProductNE.png",
+              video: "VideoNE.mp4",
               description: "",
               tarifs: [
                 { weight: "1g", price: 20.0 },
@@ -1370,7 +1393,7 @@ ${product.description ? `<div class="product-description">${product.description}
       }
 
       // Numéro WhatsApp BuddyCoffee au format international (sans le + ni 00)
-      const phoneNumber = "33759177158";
+      const phoneNumber = "33746762060";
 
       let message = formatOrderMessage();
 
